@@ -1,6 +1,6 @@
 {
   "redirects": [
     { "source": "/hiz", "destination": "https://tarjeta-hiz.vercel.app/", "permanent": false },
-    { "source": "/hiz/:path*", "destination": "https://tarjeta-hiz.vercel.app/:path*", "permanent": false }
+    { "source": "/hiz/(.*)", "destination": "https://tarjeta-hiz.vercel.app/$1", "permanent": false }
   ]
 }
